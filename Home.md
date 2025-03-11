@@ -3,7 +3,6 @@ E-Commerce Web Application with Spring Boot
 
 이**(나) 
 * 상품 구현(95%)
-* 회원 관련 회원가입 완료시 메일인증 구현(90%)
 * 장바구니 구현(95%)
 * 리뷰작성 구현(95%)
 
