@@ -1,4 +1,4 @@
-# ✍️penshop (2인 프로젝트)
+# ✍️penshop (3인 프로젝트)
 E-Commerce Web Application with Spring Boot
 
 이**(나) 
